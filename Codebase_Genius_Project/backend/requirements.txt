@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+GitPython
+requests
+PyYAML
+networkx
+anytree
+markdownify
+jinja2
+tree_sitter
+tree_sitter_languages
